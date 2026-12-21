@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+    *{margin: 0;
+      padding: 0;}
+
+    header{display:flex;
+           flex-direction: row;
+           align-items: center;
+           justify-content: space-between;
+           color: white;
+           background-color: rgb(41, 52, 53);
+           padding: 20px 15px;
+           font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+    h1{font-weight: bold;}   
+
+    nav{ display: flex;
+        gap: 20px;
+        color: white;
+        cursor: pointer;
+        text-decoration: none;
+       }
+ 
+
+    .but1{color: white;
+          cursor:pointer;
+          background-color: rgb(9, 191, 211);
+          border: 0px solid;
+          border-radius: 5px;
+          padding: 10px 10px;}
+
+
+    #hero {
+    background-color: aquamarine;
+    border: 1px solid white;
+    margin: 20px;
+    border-radius: 15px;
+    padding: 60px 20px;
+    text-align: left;
+    justify-content: space-between;
+    line-height: 2;}
+
+    #rev{height: 30vh;
+        display: flex;
+        flex-direction: row;
+         justify-content: center;
+         justify-content: space-around;
+         border: 1px solid white;
+         margin-left: 20px;
+         margin-right: 20px;
+         }
+
+    .spec{width: 15vw;
+        border: 2px solid white;
+        border-radius: 10px;
+        align-content: center;
+          background-color: gray;
+          justify-content: space-between;}
+
+        
+</style>
+
+</head>
+
+
+<body>
+    <div>
+
+        <header>
+            <h1>ShopEase</h1>
+
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">Products</a>
+                <a href="#">Categories</a>
+                <a href="#">Contact</a>
+            </nav>
+
+            <button type="button" class="but1">Login</button>
+        </header>
+
+    </div>
+    
+    <main>
+        <section>
+            <div id="hero">
+                <h1>Big Shopping Sale!</h1>
+
+                <p>Discover amazing products at affordable prices</p>
+
+                <button type="button" class="but1">Shop Now</button>
+            </div>
+        </section>
+
+        <section id="rev">
+            <div class="spec">
+                <p>Laptop</p>
+                <p>Price: $4500</p>
+                <button type="button" class="but1">Add to Cart</button>
+            </div>
+            <div class="spec">
+                <p>Mobile</p>
+                <p>Price: $4500</p>
+                <button type="button" class="but1">Add to Cart</button>
+            </div>
+            <div class="spec">
+                <p>Headphones</p>
+                <p>Price: $4500</p>
+                <button type="button" class="but1">Add to Cart</button>
+            </div>
+            <div class="spec">
+                <p>Watch</p>
+                <p>Price: $4500</p>
+                <button type="button" class="but1">Add to Cart</button>
+            </div>
+            <div class="spec">
+                <p>Charger</p>
+                <p>Price: $4500</p>
+                <button type="button" class="but1">Add to Cart</button>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
