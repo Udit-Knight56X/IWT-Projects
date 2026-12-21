@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    *{padding: 0;
+      margin: 0;}
+
+    header{ height: 15vh;
+            width: 100%;
+            display: flex;
+            position: sticky;      /*Sticky initially follow layout but sticks after a condition is met*/
+            top: 0px;
+            background-color: purple;
+            justify-content: space-around;
+            align-items: center;
+            color: white;
+        }  
+
+   nav{display: flex;
+       color: white;
+       gap: 20px;
+    }
+
+    nav a{color: white;
+          text-decoration: none;}
+
+    body{background-color: rgb(239, 227, 239);
+         font-family: cursive;
+         color: purple;
+    }
+
+    button{background-color: #5b168a;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 15px;
+    }
+
+    #cards{display: flex;
+           justify-content: space-around;
+           gap: 20px;
+           padding: 20px;
+        }
+     
+    .ards {
+    min-height: 45vh;
+    width: 30vw;
+    text-align: center;
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+    box-sizing: border-box;
+}    
+
+    .ards img {
+    width: 100%;
+    max-width: 180px;
+    height: 180px;
+    object-fit: contain;
+    display: block;
+    margin: 15px auto;
+} 
+
+</style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>TECH STORE</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+   <main>
+    <section>
+         <h1 style="text-align: center; margin: 20px ;">Features Products</h1>
+
+    <div id="cards">
+
+        <div class="ards">
+            <img src="Laptop.png" alt="Laptop">
+            <h2>Laptop</h2>
+            <p>16Gb Ram & 512GB SSD</p>
+            <button type="button">View More</button>
+        </div>
+        <div class="ards">
+            <img src="Mobile.png" alt="Mobile">
+            <h2>Mobile</h2>
+            <p>8Gb Ram & 128GB</p>
+            <button type="button">View More</button>
+        </div>
+        <div class="ards">
+            <img src="SmartWatch.png" alt="SmartWatch">
+            <h2>SmartWatch</h2>
+            <p>1Gb Ram & 2GB </p>
+            <button type="button">View More</button>
+        </div>
+        
+    </div>
+
+    </section>
+   </main>
+    
+</body>
+</html>
